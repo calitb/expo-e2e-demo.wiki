@@ -36,7 +36,13 @@ yarn add -D @types/jest detox jest jest-circus ts-jest
 expo install @expo/xcpretty
 ```
 
-Move the `@expo/xcpretty` dependency into the `devDependencies` in your package.json.
+Move the `@expo/xcpretty` and `@config-plugins/detox` dependencies into the `devDependencies` in your package.json.
+
+Add `@config-plugins/detox` into the plugins section in your `app.json` file.
+
+```
+"plugins": ["@config-plugins/detox"]
+```
 
 ### Setup
 
