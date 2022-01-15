@@ -113,6 +113,13 @@ yarn e2e:ios
 
 2. In the `detox.config.js` we configured screenshots to be saved whenever the tests fail `keepOnlyFailedTestsArtifacts`.
 
+You can add these two folder to your `.gitignore` file:
+
+```
+meta/screenshots
+.artifacts
+```
+
 ## Setup Github workflow
 
 Something to consider is this workflow has only be tested when running in a Mac machine (`runs-on: macOS-latest`). This machine is 10 times more expensive than the default Linux machine you probably use for all your other github workflows.
